@@ -4,7 +4,7 @@
 project = "django-shop"
 author = "Kevin Bowen"
 copyright = f"%Y, {author}"
-release = "0.2.10"
+release = "0.2.11"
 
 # -- General configuration --------------------------------------------
 extensions = [
