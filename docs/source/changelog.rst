@@ -27,6 +27,30 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+django-shop 0.2.11 (2026-12-07)
+===============================
+
+New features
+------------
+
+-  (`#344 <https://github.com/kevinbowen777/django-shop/344>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+- : Update psycopg to 3.3.9
+
+-  (`#340 <https://github.com/kevinbowen777/django-shop/340>`_): Update GitHub actions with zizmor recommendations
+
+-  (`#344 <https://github.com/kevinbowen777/django-shop/344>`_): Update django to 6.1.4
+
+
+Contributor-facing changes
+--------------------------
+
+- : Update coverage to 7.17.5
+
 django-shop 0.2.10 (2026-11-11)
 ===============================
 
